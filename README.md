@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <!-- Typing SVG Intro -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?color=00FFAB&size=28&center=true&vCenter=true&width=800&lines=Hi+there+👋,+I'm+Dinesh+Thanneeru;Software+Developer+with+1%2B+years+experience;Java+|+Spring+Boot+|+Python+|+SQL;Passionate+about+Clean+Code+and+Web+Tech)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?color=00FFAB&size=28&center=true&vCenter=true&width=800&lines=Hi+there+👋,+I'm+Dinesh+Thanneeru;Devops+Engineer+with+2%2B+years+experience;Docker+|+Kubernetes+AWS+|+Python+|+Linux;Passionate+about+Clean+Code+and+Web+Tech)](https://git.io/typing-svg)
 
 ---
 
@@ -25,6 +25,7 @@ Here are some ideas to get you started:
 I love turning ideas into reality through clean code, modern frameworks, and creative problem-solving.  -->
 
 ---
+<!--
 
 ## 🚀 Tech Stack & Skills  
 
@@ -45,7 +46,7 @@ I love turning ideas into reality through clean code, modern frameworks, and cre
 
 ### 🔧 Tools & Version Control  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)  
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)   -->
 
 ---
 
