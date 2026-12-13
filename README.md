@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <!-- Typing SVG Intro -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?color=00FFAB&size=28&center=true&vCenter=true&width=800&lines=Hi+there+👋,+I'm+Dinesh+Thanneeru;Devops+Engineer+with+2%2B+years+experience;Docker+|+Kubernetes+AWS+|+Python+|+Linux;Passionate+about+Clean+Code+and+Web+Tech)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?color=00FFAB&size=28&center=true&vCenter=true&width=800&lines=Hi+there+👋,+I'm+Dinesh+Thanneeru;Devops+Engineer+with+2%2B+years+experience;Docker+|+Kubernetes+|+AWS+|+Python+|+Linux;Passionate+about+Clean+Code+and+Web+Tech)](https://git.io/typing-svg)
 
 ---
 
