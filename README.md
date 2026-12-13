@@ -20,8 +20,9 @@ Here are some ideas to get you started:
 ---
 
 ## 💻 About Me  
-💻 **Software Developer** with **1+ years of experience** in building efficient, scalable, and maintainable applications.  
-I love turning ideas into reality through clean code, modern frameworks, and creative problem-solving.  
+💻 **Devops Engineer** with **2+ years of experience** 
+<!----in building efficient, scalable, and maintainable applications.  
+I love turning ideas into reality through clean code, modern frameworks, and creative problem-solving.  -->
 
 ---
 
